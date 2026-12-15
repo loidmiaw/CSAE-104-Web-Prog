@@ -4,8 +4,8 @@ body {
   min-height: 100vh;
   display: grid;
   place-items: center;
-  background: #eef4f1;
-  color: #1c2b25;
+  background: #faf6f2;
+  color: #2b2230;
 }
 main {
   width: min(26rem, 92vw);
@@ -16,25 +16,29 @@ main {
   text-align: center;
 }
 .splash main { background: transparent; box-shadow: none; }
-.bar { height: 8px; background: #dbe7e1; border-radius: 4px; overflow: hidden; }
-.bar span { display: block; height: 100%; width: 0; background: #1f7a5c; animation: fill 2s linear forwards; }
+.bar { height: 8px; background: #f1dde4; border-radius: 4px; overflow: hidden; }
+.bar span { display: block; height: 100%; width: 0; background: #f2b134; animation: fill 2s linear forwards; }
 @keyframes fill { to { width: 100%; } }
 .btn {
   display: inline-block;
   padding: 0.6rem 1.2rem;
   margin: 0.3rem;
   border-radius: 8px;
-  border: 2px solid #1f7a5c;
-  background: #1f7a5c;
+  border: 2px solid #7a1f3d;
+  background: #7a1f3d;
   color: #fff;
   text-decoration: none;
   font: inherit;
   font-weight: 600;
   cursor: pointer;
 }
-.btn.alt { background: transparent; color: #1f7a5c; }
+.btn.alt { background: transparent; color: #7a1f3d; }
 form { text-align: left; display: grid; gap: 0.8rem; }
 label { display: grid; gap: 0.25rem; font-weight: 600; }
-input { padding: 0.55rem; font-size: 1rem; border: 1px solid #9fb3aa; border-radius: 6px; }
+input { padding: 0.55rem; font-size: 1rem; border: 1px solid #cdbcc0; border-radius: 6px; }
 .error { color: #b8453a; min-height: 1.2em; margin: 0; }
 .ok { color: #1f7a5c; min-height: 1.2em; margin: 0; }
+
+.btn:hover { background: #5c1630; border-color: #5c1630; color: #fff; }
+.btn.alt:hover { background: #f6e3ea; color: #7a1f3d; border-color: #7a1f3d; }
+.logo { display: block; height: 72px; width: auto; margin: 0 auto 1rem; }

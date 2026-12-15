@@ -6,7 +6,7 @@ const user = JSON.parse(sessionStorage.getItem("user") || "null");
 if (!user) {
   location.href = "splash.html";
 } else {
-  document.querySelector("#welcome").textContent = `Hello, ${user.name}`;
+  document.querySelector("#welcome").textContent = `Welcome back, ${user.name}!`;
   document.querySelector("#logout").addEventListener("click", () => {
     sessionStorage.removeItem("user");
     location.href = "splash.html";
@@ -42,9 +42,11 @@ const pinnedNotice = { ...notice, pinned: true }; // spread: copy, then override
 /* ---- Render the list (step 9) ---- */
 
 const list = document.querySelector("#list");
+const empty = document.querySelector("#empty");
 
 function render(items) {
   list.innerHTML = ""; // clear the old list first
+  empty.hidden = items.length > 0; // show a message when nothing matches
   items.forEach((n) => {
     const li = document.createElement("li");
     li.textContent = `${n.title}: ${n.message}`;

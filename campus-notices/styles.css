@@ -1,12 +1,13 @@
 /* Step 2: colour variables and base styles */
 :root {
-  --brand: #1d4e89;
-  --brand-soft: #e0ecf8;
+  --brand: #7a1f3d;
+  --brand-soft: #f6e3ea;
+  --accent: #f2b134;
   --surface: #ffffff;
-  --page: #f4f7fa;
-  --text: #1f2933;
-  --border: #d9e2ec;
-  --radius: 8px;
+  --page: #faf6f2;
+  --text: #2b2230;
+  --border: #e6d9d9;
+  --radius: 12px;
 }
 
 * { box-sizing: border-box; }
@@ -92,7 +93,7 @@ button {
   font: inherit;
   cursor: pointer;
 }
-button:hover { background: #163b69; }
+button:hover { background: #5c1630; }
 
 /* Lab 3 step 1: mobile-first base */
 img { max-width: 100%; height: auto; }
@@ -133,3 +134,13 @@ aside { padding: 0 16px; }
   aside  { grid-area: aside; }
   footer { grid-area: footer; }
 }
+
+/* My own touches: gold accents, tag colour and the school logo */
+header { border-bottom: 4px solid var(--accent); }
+.notice { border-left: 6px solid var(--accent); }
+.tag { color: var(--brand); font-weight: 600; }
+
+.brand { display: flex; align-items: center; gap: 12px; }
+.brand h1 { margin: 0; font-size: 1.6rem; }
+.tagline { margin: 0; font-size: 0.9rem; opacity: 0.85; }
+.logo { height: 52px; width: auto; }

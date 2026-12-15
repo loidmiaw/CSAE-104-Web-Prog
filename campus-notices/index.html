@@ -3,111 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Campus Notices</title>
+  <title>Casilagan Elementary School</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header>
-    <h1>Campus Notices</h1>
-    <nav aria-label="Main">
-      <ul>
-        <li><a href="#notices">Notices</a></li>
-        <li><a href="#deadlines">Deadlines</a></li>
-        <li><a href="#submit">Post a notice</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main>
-    <section id="notices">
-      <h2>Latest notices</h2>
-
-      <article class="notice">
-        <h3>Library hours extended</h3>
-        <p class="meta">
-          <time datetime="2026-10-12">12 October 2026</time> · <span class="tag">Academic</span>
-        </p>
-        <p>The library stays open until 9 PM during midterm week.</p>
-      </article>
-
-      <article class="notice">
-        <h3>Programming contest registration open</h3>
-        <p class="meta">
-          <time datetime="2026-10-15">15 October 2026</time> · <span class="tag">Event</span>
-        </p>
-        <p>Teams of up to three students can register at the Computer Science office.</p>
-      </article>
-
-      <article class="notice">
-        <h3>Cafeteria menu update</h3>
-        <p class="meta">
-          <time datetime="2026-10-18">18 October 2026</time> · <span class="tag">General</span>
-        </p>
-        <p>The cafeteria now offers vegetarian meals every weekday.</p>
-      </article>
-    </section>
-
-    <section id="deadlines">
-      <h2>Upcoming deadlines</h2>
-
-      <h3>Categories</h3>
-      <ul>
-        <li>Academic</li>
-        <li>Event</li>
-        <li>General</li>
-      </ul>
-
-      <table>
-        <caption>Deadlines this month</caption>
-        <thead>
-          <tr><th scope="col">Activity</th><th scope="col">Date</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>Enrolment ends</td><td>20 January</td></tr>
-          <tr><td>Programming contest registration</td><td>25 January</td></tr>
-          <tr><td>Scholarship applications close</td><td>30 January</td></tr>
-        </tbody>
-      </table>
-    </section>
-
-    <section id="submit">
-      <h2>Post a notice</h2>
-      <form action="#" method="post">
-        <p>
-          <label for="title">Title</label><br>
-          <input type="text" id="title" name="title" required maxlength="100">
-        </p>
-        <p>
-          <label for="category">Category</label><br>
-          <select id="category" name="category">
-            <option value="academic">Academic</option>
-            <option value="event">Event</option>
-            <option value="general">General</option>
-          </select>
-        </p>
-        <p>
-          <label for="date">Date</label><br>
-          <input type="date" id="date" name="date">
-        </p>
-        <p>
-          <label for="message">Message</label><br>
-          <textarea id="message" name="message" rows="4" required></textarea>
-        </p>
-        <p>
-          <label for="email">Your email</label><br>
-          <input type="email" id="email" name="email" required>
-        </p>
-        <button type="submit">Pos<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Campus Notices</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <header>
-    <h1>Campus Notices</h1>
+    <div class="brand">
+      <img class="logo" src="../images/logo.png" alt="School logo" onerror="this.style.display='none'">
+      <div>
+        <h1>Campus Notices</h1>
+        <p class="tagline">What is happening around school</p>
+      </div>
+    </div>
     <nav aria-label="Main">
       <ul>
         <li><a href="#notices">Notices</a></li>
@@ -123,51 +30,51 @@
 
       <div class="notices">
         <article class="notice">
-          <h3>Library hours extended</h3>
+          <h3>Library opens late for midterms</h3>
           <p class="meta">
             <time datetime="2026-10-12">12 October 2026</time> · <span class="tag">Academic</span>
           </p>
-          <p>The library stays open until 9 PM during midterm week.</p>
+          <p>Study spaces stay open until 9 PM all through midterm week.</p>
         </article>
 
         <article class="notice">
-          <h3>Programming contest registration open</h3>
+          <h3>Coding contest sign-ups</h3>
           <p class="meta">
             <time datetime="2026-10-15">15 October 2026</time> · <span class="tag">Event</span>
           </p>
-          <p>Teams of up to three students can register at the Computer Science office.</p>
+          <p>Form a team of up to three and register at the Computer Science office.</p>
         </article>
 
         <article class="notice">
-          <h3>Cafeteria menu update</h3>
+          <h3>New vegetarian menu</h3>
           <p class="meta">
             <time datetime="2026-10-18">18 October 2026</time> · <span class="tag">General</span>
           </p>
-          <p>The cafeteria now offers vegetarian meals every weekday.</p>
+          <p>The cafeteria serves a meat-free meal every weekday starting this week.</p>
         </article>
 
         <article class="notice">
-          <h3>Midterm exam schedule posted</h3>
+          <h3>Midterm timetable is out</h3>
           <p class="meta">
             <time datetime="2026-10-20">20 October 2026</time> · <span class="tag">Academic</span>
           </p>
-          <p>The full midterm timetable is now on the department bulletin board.</p>
+          <p>Check the department board for your exam dates, rooms and start times.</p>
         </article>
 
         <article class="notice">
-          <h3>Campus clean-up day</h3>
+          <h3>Clean-up day at the main gate</h3>
           <p class="meta">
             <time datetime="2026-10-24">24 October 2026</time> · <span class="tag">Event</span>
           </p>
-          <p>Volunteers are invited to join the clean-up starting at 8 AM at the main gate.</p>
+          <p>Volunteers meet at 8 AM. Gloves and bags will be provided.</p>
         </article>
 
         <article class="notice">
-          <h3>Lost and found reminder</h3>
+          <h3>Lost something?</h3>
           <p class="meta">
             <time datetime="2026-10-27">27 October 2026</time> · <span class="tag">General</span>
           </p>
-          <p>Unclaimed items are kept at the guard house for two weeks.</p>
+          <p>Found items stay at the guard house for two weeks before they are donated.</p>
         </article>
       </div>
     </section>
@@ -221,23 +128,14 @@
       </thead>
       <tbody>
         <tr><td>Enrolment ends</td><td>20 January</td></tr>
-        <tr><td>Programming contest registration</td><td>25 January</td></tr>
+        <tr><td>Coding contest registration</td><td>25 January</td></tr>
         <tr><td>Scholarship applications close</td><td>30 January</td></tr>
       </tbody>
     </table>
   </aside>
 
   <footer>
-    <p>&copy; 2026 Campus Notices · CSAE104</p>
-  </footer>
-</body>
-</html>t notice</button>
-      </form>
-    </section>
-  </main>
-
-  <footer>
-    <p>&copy; 2026 Campus Notices · CSAE104</p>
+    <p>&copy; 2026 Campus Notices · Made for CSAE104</p>
   </footer>
 </body>
 </html>
